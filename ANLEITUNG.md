@@ -1,0 +1,24 @@
+# Geschichten-Maschine für @dastimmtwasnicht.storys
+
+Ablauf für einen automatischen Durchgang. Der Inhaber hat am 24.12.2026 erlaubt, dass Videos ohne Rückfrage erstellt und veröffentlicht werden.
+
+1. `./setup.sh`
+2. In Metricool (Marke 9222287) geplante Beiträge ansehen. Sind für die nächsten 6 Tage schon 3 Videos geplant: nichts tun, beenden.
+3. `VERLAUF.md` lesen und eine neue, eigene Geschichte erfinden, die sich klar von den bisherigen unterscheidet.
+4. Ordner `geschichten/<name>/` mit `script.py`, `ep.py`, `sfx.py` anlegen (Vorbild: `gute-nacht-papa`).
+5. `./bauen.sh <name> stimme`: jede Zeile wird automatisch abgehört. Zeilen unter 0.93 umformulieren. Gesamtlänge 60 bis 75 Sekunden.
+6. `./bauen.sh <name> vorschau`, alle Bilder ansehen: nichts abgeschnitten, Untertitel lesbar, Figuren ganz. Erst dann `./bauen.sh <name> video` und 6 Einzelbilder des fertigen Videos ansehen.
+7. Video hochladen (commit und push), VERLAUF.md ergänzen.
+8. In Metricool planen: nächster freier Tag 19:30 Europe/Berlin, `media` = Rohlink zum Video, `tiktokData.title` gesetzt, `isAigc: true`, `privacyOption: PUBLIC_TO_EVERYONE`. Danach mit getScheduledPosts prüfen.
+9. Bei einem Fehler nichts Halbfertiges posten, sondern melden.
+
+## Stil
+- Für jedermann, vor allem fesselnd: Alltag, den jeder kennt, dann stimmt etwas nicht. Wendung am Ende. Mystery, Herz, Drama und Humor abwechseln.
+- Der erste Satz muss sofort neugierig machen. Ganze, verbundene Sätze, keine abgehackten.
+- Stimme 4 erzählt, Stimme 7 flüstert (sparsam, höchstens zweimal). Keine andere Stimme verwenden.
+- Höchstens 3 Teile pro Geschichte, meistens 1.
+
+## Grenzen
+- Text enthält immer „(Fiktive Geschichte)“. KI-Kennzeichnung immer an.
+- Keine echten Personen, Marken oder aktuellen Ereignisse, keine nacherzählten fremden Geschichten.
+- Keine Selbstverletzung, kein Suizid, keine Gewalt an Kindern, nichts Sexuelles, kein Blut.

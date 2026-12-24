@@ -1,0 +1,18 @@
+B=[
+(4,.35,[('turn','Dreh dich um, hat die Stimme am Handy gesagt.')]),
+(4,.4,[('turn','Ich drehe mich um, und am Ende vom Flur stehe ich.')]),
+(4,.4,[('face','Nicht älter, sondern genau wie jetzt, mit demselben Pullover,'),('face','nur dass er lächelt, und ich nicht.')]),
+(4,.4,[('step','Er kommt langsam näher, und mit jedem Schritt wird es dunkler im Flur.')]),
+(4,.15,[('step','Dann flüstert er:')]),
+(7,.5,[('step','Einer von uns bleibt für immer hier.')]),
+(4,.35,[('door3','Ich reiße am Riegel, aber er klemmt,'),('door3','und da schiebt der Ältere einen Zettel unter der Tür durch.')]),
+(4,.5,[('note3','Darauf steht: Er lebt nur im Dunkeln. Mach Licht!')]),
+(4,.35,[('cand','Die Lampe ist kaputt, aber einen Fehler hat er gemacht,'),('cand','denn er selbst hat mir die Kerzen geschickt.')]),
+(4,.3,[('match','Meine Hände zittern, das erste Streichholz bricht ab,'),('match','aber das zweite brennt.')]),
+(4,.5,[('match','Ich halte es an die Kerzen,'),('empty','und auf einmal ist der Flur leer.')]),
+(4,.15,[('open','Der Riegel springt auf, und der Ältere sagt nur:')]),
+(7,.5,[('open','Zehn Jahre habe ich darauf gewartet.')]),
+(4,.5,[('gone','Dann war er weg, und es kam nie wieder ein Paket,'),('gone','bis heute Morgen.')]),
+(4,.35,[('note4','Darin lag nur ein Zettel, in meiner eigenen Handschrift:')]),
+(7,1.9,[('note4','Kerzen brennen nicht ewig.')]),
+]

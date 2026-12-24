@@ -1,0 +1,15 @@
+B=[
+(4,.4,[('hall2','Vor meiner Tür steht mein älteres Ich, und hinter mir geht das dritte Paket auf,'),('hall2','und darin klingelt ein Handy.')]),
+(4,.35,[('phone','Es ist mein eigenes Handy, nur der Bildschirm ist zersprungen,'),('phone','und der Anrufer heißt: Ich.')]),
+(4,.3,[('call','Ich gehe ran, und am anderen Ende höre ich meine eigene Stimme.')]),
+(4,.4,[('call','Ich frage, wer da spricht, und sie sagt: Du, in zehn Minuten.')]),
+(4,.15,[('call','Dann sagt sie ganz ruhig:')]),
+(7,.5,[('call','Er lügt. Lass den Riegel zu.')]),
+(4,.4,[('knock','Im selben Moment hämmert der Ältere gegen die Tür,'),('knock','und er schreit: Frag ihn, wer das Licht ausgemacht hat!')]),
+(4,.45,[('lamp2','Da wird mir eiskalt, denn die Glühbirne und die Kerzen'),('lamp2','waren nie eine Warnung.')]),
+(4,.5,[('lamp2','Er hat die Lampe selbst kaputt gemacht,'),('fuse','und er hat auch den Strom abgestellt,'),('fuse','damit ich seinen Paketen vertraue.')]),
+(4,.6,[('boltc','Und der Riegel sollte nie jemanden draußen halten,'),('boltc','er sollte mich hier drinnen halten.')]),
+(4,.5,[('mirror','Plötzlich hört das Klopfen auf, und es ist völlig still.')]),
+(4,.35,[('mirror','Und die Stimme am Handy sagt nur noch einen Satz:')]),
+(7,1.7,[('mirror','Dreh dich um.')]),
+]

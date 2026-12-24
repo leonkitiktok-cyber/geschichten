@@ -1,0 +1,15 @@
+B=[
+(4,.4,[('chat','Jeden Abend um acht schreibt mir eine fremde Nummer:'),('chat','Gute Nacht, Papa.')]),
+(4,.4,[('chat','Dabei habe ich gar keine Kinder,'),('chat','und die Nummer habe ich erst seit drei Wochen.')]),
+(4,.4,[('days','Zuerst habe ich nicht geantwortet, aber die Nachricht kam jeden Abend wieder.')]),
+(4,.5,[('reply','Und gestern stand da plötzlich:'),('reply','Papa, bist du böse auf mich?')]),
+(4,.55,[('reply','Das habe ich nicht ausgehalten, also habe ich geschrieben:'),('reply','Nein, mein Schatz. Schlaf gut.')]),
+(4,.4,[('call','Heute Morgen ruft mich eine Frau an, und sie weint.')]),
+(4,.5,[('frame','Sie sagt, die Nummer hat früher ihrem Mann gehört,'),('frame','und er ist vor drei Jahren gestorben.')]),
+(4,.4,[('call2','Ich entschuldige mich sofort, aber sie sagt:'),('call2','Nein, ich wollte Danke sagen.')]),
+(4,.6,[('window','Danke, dass Sie meiner Tochter seit drei Jahren jeden Abend antworten.')]),
+(4,.5,[('shock','Mir wird eiskalt, denn ich habe nur ein einziges Mal geantwortet.')]),
+(4,.4,[('scroll','Dann schickt sie mir ein Foto vom Chat,'),('scroll','über tausend Nachrichten, und auf jede kam eine Antwort.')]),
+(4,.45,[('last','Und ganz unten, direkt unter meiner, steht noch eine, die nicht von mir ist:')]),
+(7,2.4,[('last','Danke, dass du jetzt da bist.')]),
+]

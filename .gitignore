@@ -1,0 +1,7 @@
+engine/modelle/
+__pycache__/
+*.wav
+seg*.mp4
+st*.jpg
+t.json
+l.txt
