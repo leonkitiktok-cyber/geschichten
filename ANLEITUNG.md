@@ -3,14 +3,21 @@
 Ablauf für einen automatischen Durchgang. Der Inhaber hat am 24.12.2026 erlaubt, dass Videos ohne Rückfrage erstellt und veröffentlicht werden.
 
 1. `./setup.sh`
-2. In Metricool (Marke 9222287) geplante Beiträge ansehen. Sind für die nächsten 6 Tage schon 3 Videos geplant: nichts tun, beenden.
+2. In Metricool (Marke 9222287, nur TikTok) geplante Beiträge ansehen. Ist für den nächsten Tag um 19:30 schon ein Video geplant: nichts tun, beenden. Nie mehr als ein Video pro Durchgang, höchstens 18 pro Monat (Gratis-Tarif: 20).
 3. `VERLAUF.md` lesen und eine neue, eigene Geschichte erfinden, die sich klar von den bisherigen unterscheidet.
 4. Ordner `geschichten/<name>/` mit `script.py`, `ep.py`, `sfx.py` anlegen (Vorbild: `gute-nacht-papa`).
 5. `./bauen.sh <name> stimme`: jede Zeile wird automatisch abgehört. Zeilen unter 0.93 umformulieren. Gesamtlänge 60 bis 75 Sekunden.
 6. `./bauen.sh <name> vorschau`, alle Bilder ansehen: nichts abgeschnitten, Untertitel lesbar, Figuren ganz. Erst dann `./bauen.sh <name> video` und 6 Einzelbilder des fertigen Videos ansehen.
 7. Video hochladen (commit und push), VERLAUF.md ergänzen.
-8. In Metricool planen: nächster freier Tag 19:30 Europe/Berlin, `media` = Rohlink zum Video, `tiktokData.title` gesetzt, `isAigc: true`, `privacyOption: PUBLIC_TO_EVERYONE`. Danach mit getScheduledPosts prüfen.
+8. In Metricool planen: nächster Tag 19:30 Europe/Berlin, `media` = `https://raw.githubusercontent.com/leonkitiktok-cyber/geschichten/main/videos/<name>.mp4` (Metricool kopiert die Datei beim Planen), `tiktokData.title` gesetzt, `isAigc: true`, `privacyOption: PUBLIC_TO_EVERYONE`. Danach mit getScheduledPosts prüfen.
 9. Bei einem Fehler nichts Halbfertiges posten, sondern melden.
+
+## Hinweise zum Programm
+- `render.py vorschau` zeigt je Szene drei Bilder. Eine Szene ist eine Funktion, die `f(t,d)` zurückgibt (t = Sekunden seit Szenenbeginn).
+- Untertitel liegen bei y 1215 bis 1480. Wichtiges im Bild gehört zwischen y 300 und 1150, rechts 60 Pixel frei lassen.
+- `sfx.py` darf jeden Szenennamen aus `script.py` über `O['name']` ansprechen. Musik muss klar leiser sein als die Stimme (Ausgabe „voice/bed“ mindestens 11 dB).
+- Bildrendern dauert etwa vier Minuten, also mit langem Zeitlimit starten.
+- Der Inhaber hört die Videos nicht vorab. Im Zweifel die einfachere, sichere Fassung wählen.
 
 ## Stil
 - Für jedermann, vor allem fesselnd: Alltag, den jeder kennt, dann stimmt etwas nicht. Wendung am Ende. Mystery, Herz, Drama und Humor abwechseln.
