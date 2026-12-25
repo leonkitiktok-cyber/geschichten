@@ -8,9 +8,18 @@ Ablauf für einen automatischen Durchgang. Der Inhaber hat am 24.12.2026 erlaubt
 4. Ordner `geschichten/<name>/` mit `script.py`, `ep.py`, `sfx.py` anlegen (Vorbild für Aufbau und Bilder: `klassenfoto`).
 5. `./bauen.sh <name> stimme`: jeder Absatz wird automatisch abgehört („Verstanden“). Absätze unter 0.93 umformulieren. Gesamtlänge 60 bis 75 Sekunden.
 6. `./bauen.sh <name> vorschau`, alle Bilder ansehen: nichts abgeschnitten, Untertitel lesbar, Figuren ganz. Erst dann `./bauen.sh <name> video` und 6 Einzelbilder des fertigen Videos ansehen.
-7. Video hochladen (commit und push), VERLAUF.md ergänzen.
-8. In Metricool planen: nächster Tag 19:30 Europe/Berlin, `media` = `https://raw.githubusercontent.com/leonkitiktok-cyber/geschichten/main/videos/<name>.mp4` (Metricool kopiert die Datei beim Planen), `tiktokData.title` gesetzt, `isAigc: true`, `privacyOption: PUBLIC_TO_EVERYONE`. Danach mit getScheduledPosts prüfen.
+7. Video mit `./videos.sh hochladen <name>` in den Zweig `videos` legen (niemals in `main`, dort ist `videos/*.mp4` gesperrt). VERLAUF.md ergänzen, Programmdateien committen und auf `main` pushen.
+8. In Metricool planen: nächster Tag 19:30 Europe/Berlin, `media` = `https://raw.githubusercontent.com/leonkitiktok-cyber/geschichten/videos/videos/<name>.mp4` (Metricool kopiert die Datei beim Planen), `tiktokData.title` gesetzt, `isAigc: true`, `privacyOption: PUBLIC_TO_EVERYONE`. Danach mit getScheduledPosts prüfen.
 9. Bei einem Fehler nichts Halbfertiges posten, sondern melden.
+
+## Aufräumen (Wunsch des Inhabers vom 25.12.2026)
+In jedem Durchgang, auch wenn kein neues Video gebaut wird:
+1. `./videos.sh liste` zeigt, welche Videos noch gespeichert sind.
+2. Mit getScheduledPosts (Zeitraum: letzte 60 Tage bis in 7 Tagen) den Status ansehen. Zuordnung über Titel, Datum und `VERLAUF.md`.
+3. Mit `./videos.sh loeschen <name>` nur Videos entfernen, deren Beitrag `PUBLISHED` ist und deren Veröffentlichung mehr als 48 Stunden her ist.
+4. Niemals löschen: geplante (PENDING), fehlerhafte oder nie veröffentlichte Videos und alles, was sich nicht eindeutig zuordnen lässt. Im Zweifel behalten.
+Gelöscht wird nur die Videodatei bei GitHub, nie ein Beitrag in Metricool oder TikTok. Geschichte und Programmdateien bleiben, damit sich jedes Video neu bauen lässt.
+Der Zweig `videos` wird bei jeder Änderung durch einen einzigen neuen Stand ersetzt, das ist Absicht und nur dort erlaubt. `main` nie mit Gewalt überschreiben.
 
 ## Hinweise zum Programm
 - `render.py vorschau` zeigt je Szene drei Bilder. Eine Szene ist eine Funktion, die `f(t,d)` zurückgibt (t = Sekunden seit Szenenbeginn).
