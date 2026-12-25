@@ -3,7 +3,7 @@
 Ablauf für einen automatischen Durchgang. Der Inhaber hat am 24.12.2026 erlaubt, dass Videos ohne Rückfrage erstellt und veröffentlicht werden.
 
 1. `./setup.sh`
-2. In Metricool (Marke 9222287, nur TikTok) geplante Beiträge ansehen. Ist für den nächsten Tag um 19:30 schon ein Video geplant: nichts tun, beenden. Nie mehr als ein Video pro Durchgang, höchstens 18 pro Monat (Gratis-Tarif: 20).
+2. In Metricool (Marke 9222287, nur TikTok) geplante Beiträge ansehen. Ist für den nächsten Tag um 19:30 schon ein Video geplant: nichts tun, beenden. Nie mehr als ein Video pro Durchgang, höchstens 20 pro Kalendermonat (Grenze des Gratis-Tarifs, der Inhaber will sie ausnutzen). Dafür alle Beiträge des Monats zählen, in dem das neue Video erscheinen würde, auch schon veröffentlichte. Sind es 20: nichts tun, beenden.
 3. `VERLAUF.md` lesen. Ist dort eine Fortsetzung offen, den nächsten Teil machen. Sonst eine neue, eigene Geschichte erfinden, die sich klar von den bisherigen unterscheidet.
 4. Ordner `geschichten/<name>/` mit `script.py`, `ep.py`, `sfx.py` anlegen (Vorbild für Aufbau und Bilder: `klassenfoto`).
 5. `./bauen.sh <name> stimme`: jeder Absatz wird automatisch abgehört („Verstanden“). Absätze unter 0.93 umformulieren. Gesamtlänge 60 bis 75 Sekunden.
@@ -39,7 +39,7 @@ Vor dem Bauen drei verschiedene Ideen kurz aufschreiben und nur die stärkste ne
 ## Mehrteiler (Wunsch des Inhabers vom 25.12.2026: mal mehrere Teile, mal einzelne)
 - Zuerst in `VERLAUF.md` nachsehen: Steht dort „FORTSETZUNG OFFEN“, ist der nächste Teil dieser Geschichte dran, keine neue Geschichte.
 - Nach einem Mehrteiler folgen ein bis drei Einzelgeschichten, dann darf wieder ein Mehrteiler kommen. Nur wenn die Idee für 2 oder 3 Teile wirklich reicht.
-- Pro Durchgang trotzdem nur ein Video. Die Teile erscheinen also im Abstand von zwei bis drei Tagen.
+- Pro Durchgang trotzdem nur ein Video. Die Teile erscheinen also im Abstand von ein bis zwei Tagen.
 - Vor Teil 1 die ganze Geschichte bis zum Ende festlegen und in `geschichten/<name>-teil-1/PLAN.md` aufschreiben: Handlung jedes Teils, Auflösung, Figuren, Aussehen, wichtige Gegenstände. Spätere Durchgänge kennen nur diese Datei.
 - Ordner heißen `<name>-teil-1`, `<name>-teil-2` usw. Aussehen und Bilder aus dem vorigen Teil übernehmen.
 - Teil 1 und 2 enden im spannendsten Moment, die Endkarte (`ENDC`) kündigt den nächsten Teil an. Teil 2 und 3 beginnen mit einem Satz, der auch neue Zuschauer mitnimmt. Der letzte Teil löst alles auf.
