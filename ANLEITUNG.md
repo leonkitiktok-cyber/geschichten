@@ -26,6 +26,16 @@ Ablauf für einen automatischen Durchgang. Der Inhaber hat am 24.12.2026 erlaubt
 - Das Programm spricht aufeinanderfolgende Zeilen in einem Zug. Deshalb Text so schreiben, wie man ihn jemandem erzählen würde: ganze Sätze mit verschiedenen Längen, keine Aufzählung kurzer Sätze.
 - Höchstens 3 Teile pro Geschichte, meistens 1.
 
+## Spannung (Wunsch des Inhabers vom 25.12.2026: „richtig spannend und fesselnd“)
+Vor dem Bauen drei verschiedene Ideen kurz aufschreiben und nur die stärkste nehmen. Sie muss alles erfüllen:
+- Der erste Satz enthält schon das Rätsel, ohne Vorgeschichte.
+- Etwa alle 10 Sekunden passiert etwas Neues, und es wird jedes Mal schlimmer oder seltsamer.
+- Man versteht sofort, was auf dem Spiel steht.
+- Das Ende dreht die Geschichte um und ist mit einem Satz klar. Ein Detail vom Anfang bekommt dort eine neue Bedeutung.
+- Vor allem etwas zeigen, das sich sichtbar verändert. Nicht überwiegend Chats oder stehende Bilder.
+- Bilder so detailliert, hell genug und bewegt wie bei `klassenfoto`, aber jedes Mal mit neuem Schauplatz und neuem Gegenstand.
+- Auch Herz, Drama und Humor brauchen Spannung bis zur letzten Sekunde.
+
 ## Grenzen
 - Text enthält immer „(Fiktive Geschichte)“. KI-Kennzeichnung immer an.
 - Keine echten Personen, Marken oder aktuellen Ereignisse, keine nacherzählten fremden Geschichten.
