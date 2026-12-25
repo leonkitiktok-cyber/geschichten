@@ -5,7 +5,7 @@ Ablauf für einen automatischen Durchgang. Der Inhaber hat am 24.12.2026 erlaubt
 1. `./setup.sh`
 2. In Metricool (Marke 9222287, nur TikTok) geplante Beiträge ansehen. Ist für den nächsten Tag um 19:30 schon ein Video geplant: nichts tun, beenden. Nie mehr als ein Video pro Durchgang, höchstens 18 pro Monat (Gratis-Tarif: 20).
 3. `VERLAUF.md` lesen und eine neue, eigene Geschichte erfinden, die sich klar von den bisherigen unterscheidet.
-4. Ordner `geschichten/<name>/` mit `script.py`, `ep.py`, `sfx.py` anlegen (Vorbild: `gute-nacht-papa`).
+4. Ordner `geschichten/<name>/` mit `script.py`, `ep.py`, `sfx.py` anlegen (Vorbild für Aufbau und Bilder: `klassenfoto`).
 5. `./bauen.sh <name> stimme`: jeder Absatz wird automatisch abgehört („Verstanden“). Absätze unter 0.93 umformulieren. Gesamtlänge 60 bis 75 Sekunden.
 6. `./bauen.sh <name> vorschau`, alle Bilder ansehen: nichts abgeschnitten, Untertitel lesbar, Figuren ganz. Erst dann `./bauen.sh <name> video` und 6 Einzelbilder des fertigen Videos ansehen.
 7. Video hochladen (commit und push), VERLAUF.md ergänzen.

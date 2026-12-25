@@ -1,0 +1,22 @@
+def ix(n): return [l[0] for l in LN].index(n)
+def ding(q,g=.16): add(bell(880),q,g*.6); add(bell(1174.7),q+.09,g)
+def swp(q): z=tt(.18); add(np.sin(2*np.pi*(500*z+1500*z*z))*np.sin(np.pi*z/.18),q,.13)
+box_(.4,O['count'],.05); add(boom(),sw('Junge')+.2,.4); add(boom(),ls(2)+.3,.35)
+q=ls(ix('count')+1); e_=sw('fünfundzwanzig')+.15
+for i in range(24): click(q+(e_-q)*i/24,.22)
+add(boom(),e_,.6); add(thud(),e_,.5)
+swp(O['group']+.15)
+for i in range(3): ding(sw('Keine')-.1+i*.9,.1)
+q=ls(ix('jonas')+1); ding(q-.1,.18); add(boom(),q,.45); ding(sw('bevor')-.1,.1)
+q=ls(ix('move')+1)+.12; heart(O['jonas']+3,O['delete'],1.); add(bang(),q-.05,.6); add(boom(),q,.7); shr(q,q+2.4,.05)
+q=sw('plötzlich')-.1; add(whoosh(.5),q-.25,.5); add(boom(),q,.7)
+q=ls(ix('blink')+1); shr(q-1.2,q+1.3,.12); add(boom(),q+.3,.8)
+d_=O['jonas2']-O['delete']; p_=max(.75,d_/5.2)
+for i in range(int(d_/p_)): click(O['delete']+i*p_+.2,.9); swp(O['delete']+i*p_+.45); add(whoosh(.3),O['delete']+i*p_+.6,.35)
+heart(O['delete'],O['jonas2'],.7)
+swp(sw('lächelt,')-.8); q=sw('Dann'); ding(q-.1,.15); add(boom(),q,.7)
+M2=[523.3,659.3,784,659.3,587.3,523.3,440,523.3]; a_=O['morning']+.1; k=0
+while a_<ls(ix('morning')+1): add(pl(M2[k%8]),a_,.07,.3*(-1)**k); a_+=.6; k+=1
+box_(ls(ix('morning')+1),O['group2'],.05); add(boom(),ls(ix('morning')+1)+.8,.4)
+ding(O['group2']+.35,.1); ding(ls(ix('group2')+1)-.1,.18); add(boom(),ls(ix('group2')+1),.4)
+heart(O['final'],T['end']-.6,.95); q=sw('bin'); shr(ls(ix('final')+1)-1,q+.3,.1); add(boom(),q,.9); add(thud(),q,.6); box_(q+.7,T['end']-.2,.05)
