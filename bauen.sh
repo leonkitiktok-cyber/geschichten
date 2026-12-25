@@ -1,6 +1,6 @@
 #!/bin/bash
 # ./bauen.sh <ordner> stimme|vorschau|video
-set -e; ROOT="$(cd "$(dirname "$0")" && pwd)"; cd "$ROOT/geschichten/$1"; G="$ROOT/engine"
+set -e; ROOT="$(cd "$(dirname "$0")" && pwd)"; mkdir -p "$ROOT/videos"; cd "$ROOT/geschichten/$1"; G="$ROOT/engine"
 case $2 in
  stimme) python3 -W ignore $G/narr.py 2>&1 | grep -vE "sandbox|Missing";;
  vorschau) rm -f st*.jpg; python3 -W ignore $G/render.py still; ls st*.jpg;;

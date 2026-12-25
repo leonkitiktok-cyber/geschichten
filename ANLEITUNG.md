@@ -18,7 +18,7 @@ In jedem Durchgang, auch wenn kein neues Video gebaut wird:
 2. Mit getScheduledPosts (Zeitraum: letzte 60 Tage bis in 7 Tagen) den Status ansehen. Zuordnung über Titel, Datum und `VERLAUF.md`.
 3. Mit `./videos.sh loeschen <name>` nur Videos entfernen, deren Beitrag `PUBLISHED` ist und deren Veröffentlichung mehr als 48 Stunden her ist.
 4. Niemals löschen: geplante (PENDING), fehlerhafte oder nie veröffentlichte Videos und alles, was sich nicht eindeutig zuordnen lässt. Im Zweifel behalten.
-Gelöscht wird nur die Videodatei bei GitHub, nie ein Beitrag in Metricool oder TikTok. Geschichte und Programmdateien bleiben, damit sich jedes Video neu bauen lässt.
+Gelöscht wird nur die Videodatei bei GitHub, nie ein Beitrag in Metricool oder TikTok. Geschichte und Programmdateien bleiben, damit sich die Videos neu bauen lassen (außer paket-teil-1, dessen Programmdateien fehlen).
 Der Zweig `videos` wird bei jeder Änderung durch einen einzigen neuen Stand ersetzt, das ist Absicht und nur dort erlaubt. `main` nie mit Gewalt überschreiben.
 
 ## Hinweise zum Programm
