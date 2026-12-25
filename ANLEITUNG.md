@@ -6,7 +6,7 @@ Ablauf für einen automatischen Durchgang. Der Inhaber hat am 24.12.2026 erlaubt
 2. In Metricool (Marke 9222287, nur TikTok) geplante Beiträge ansehen. Ist für den nächsten Tag um 19:30 schon ein Video geplant: nichts tun, beenden. Nie mehr als ein Video pro Durchgang, höchstens 18 pro Monat (Gratis-Tarif: 20).
 3. `VERLAUF.md` lesen und eine neue, eigene Geschichte erfinden, die sich klar von den bisherigen unterscheidet.
 4. Ordner `geschichten/<name>/` mit `script.py`, `ep.py`, `sfx.py` anlegen (Vorbild: `gute-nacht-papa`).
-5. `./bauen.sh <name> stimme`: jede Zeile wird automatisch abgehört. Zeilen unter 0.93 umformulieren. Gesamtlänge 60 bis 75 Sekunden.
+5. `./bauen.sh <name> stimme`: jeder Absatz wird automatisch abgehört („Verstanden“). Absätze unter 0.93 umformulieren. Gesamtlänge 60 bis 75 Sekunden.
 6. `./bauen.sh <name> vorschau`, alle Bilder ansehen: nichts abgeschnitten, Untertitel lesbar, Figuren ganz. Erst dann `./bauen.sh <name> video` und 6 Einzelbilder des fertigen Videos ansehen.
 7. Video hochladen (commit und push), VERLAUF.md ergänzen.
 8. In Metricool planen: nächster Tag 19:30 Europe/Berlin, `media` = `https://raw.githubusercontent.com/leonkitiktok-cyber/geschichten/main/videos/<name>.mp4` (Metricool kopiert die Datei beim Planen), `tiktokData.title` gesetzt, `isAigc: true`, `privacyOption: PUBLIC_TO_EVERYONE`. Danach mit getScheduledPosts prüfen.
@@ -22,7 +22,8 @@ Ablauf für einen automatischen Durchgang. Der Inhaber hat am 24.12.2026 erlaubt
 ## Stil
 - Für jedermann, vor allem fesselnd: Alltag, den jeder kennt, dann stimmt etwas nicht. Wendung am Ende. Mystery, Herz, Drama und Humor abwechseln.
 - Der erste Satz muss sofort neugierig machen. Ganze, verbundene Sätze, keine abgehackten.
-- Stimme 4 erzählt, Stimme 7 flüstert (sparsam, höchstens zweimal). Keine andere Stimme verwenden.
+- Kennung 4 erzählt, Kennung 7 ist die leise, tiefe zweite Stimme (sparsam, höchstens zweimal). Keine andere Stimme verwenden. Seit 25.12.2026 steckt hinter der 4 die vom Inhaber ausgewählte neue Stimme („Stimme 1“, Supertonic 3); in `script.py` bleibt alles wie bisher.
+- Das Programm spricht aufeinanderfolgende Zeilen in einem Zug. Deshalb Text so schreiben, wie man ihn jemandem erzählen würde: ganze Sätze mit verschiedenen Längen, keine Aufzählung kurzer Sätze.
 - Höchstens 3 Teile pro Geschichte, meistens 1.
 
 ## Grenzen
