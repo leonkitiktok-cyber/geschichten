@@ -1,0 +1,16 @@
+B=[
+(4,.4,[('one','In unserem Garten steht ein Schneemann, den niemand gebaut hat.')]),
+(4,.45,[('one','Er steht ganz hinten am Zaun, mit dem Rücken zu uns,'),('one','und um ihn herum gibt es keine einzige Fußspur.')]),
+(4,.45,[('two','Am nächsten Morgen steht er plötzlich mitten im Garten,'),('two','und der Schnee um ihn herum ist immer noch ganz glatt.')]),
+(4,.4,[('three','Am dritten Morgen steht er direkt vor unserer Tür,'),('three','und in seinen Armen hält er meine Schneeschaufel.')]),
+(4,.5,[('ask','Meine Frau fragt leise:'),('ask','Warum schaut er eigentlich immer zum Wald?')]),
+(4,.5,[('melt','Mir reicht es, ich hole heißes Wasser und kippe es über ihn,'),('melt','bis nur noch der Hut und die Schaufel im Schnee liegen.')]),
+(4,.4,[('film','Erst am Abend sehe ich mir das Video von unserer Gartenkamera an.')]),
+(4,.4,[('beast','Um drei Uhr nachts kommt etwas aus dem Wald, viel größer als ein Mensch,'),('beast','und es geht direkt auf unser Haus zu.')]),
+(4,.5,[('shield','Aber da hebt der Schneemann die Schaufel, und das Ding weicht zurück.')]),
+(4,.5,[('truth','Er wollte nie zu uns. Er hat uns jede Nacht beschützt.')]),
+(4,.6,[('gone','Und ich habe ihn geschmolzen.')]),
+(4,.4,[('light','In diesem Moment geht draußen im Garten das Licht an.')]),
+(4,.5,[('light','Vom Wald bis zu unserer Tür führen riesige Fußspuren,')]),
+(4,2.4,[('final','und keine einzige führt zurück.')]),
+]
