@@ -6,4 +6,5 @@
 | 27.12.2026 | klassenfoto | Unbekannter Junge auf altem Klassenfoto rückt immer näher und nimmt am Ende den Platz des Erzählers ein |
 | 28.12.2026 | schneemann | Schneemann ohne Erbauer rückt jeden Morgen näher ans Haus; er beschützt es vor einem Wesen aus dem Wald, der Erzähler schmilzt ihn, Fußspuren führen nur hinein (Einzelgeschichte; gefiel dem Inhaber gut) |
 | 29.12.2026 | zimmer-zu-viel | Saugroboter-Karte zeigt ein Zimmer zu viel, darin ein roter Punkt, der dem Erzähler folgt; das Zimmer ist sein eigenes, für die Familie gibt es ihn seit Montag nicht mehr, der Roboter „entfernt“ ihn; im Küchenfenster fehlt sein Spiegelbild (dritte Einzelgeschichte in Folge, als Nächstes ist ein Mehrteiler dran) |
+| 30.12.2026 | fahrgast-teil-1 | FORTSETZUNG OFFEN: Teil 2 (letzter Teil, siehe PLAN.md im Ordner). Gebrauchtwagen meldet nachts einen unsichtbaren Fahrgast auf der Rückbank, Scheibe beschlägt, Navi fährt „nach Hause“ in den Wald, Schritte in den Pfützen (Mehrteiler, Teil 1 von 2, Mystery mit herzlichem Ende) |
 | nicht veröffentlicht | gute-nacht-papa | Fremdes Kind schreibt jeden Abend, der verstorbene Vater antwortet (gefiel dem Inhaber nicht so gut) |

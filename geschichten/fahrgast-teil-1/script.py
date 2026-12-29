@@ -1,0 +1,16 @@
+B=[
+(4,.4,[('dash','Ich fahre nachts allein nach Hause, und plötzlich piept mein Auto,'),('dash','weil sich hinten jemand nicht angeschnallt hat.')]),
+(4,.4,[('mirror','Ich schaue in den Rückspiegel, aber die Rückbank ist leer.')]),
+(4,.45,[('ext','Den Wagen habe ich erst am Samstag gebraucht gekauft, also spinnt bestimmt nur der Sensor.')]),
+(4,.5,[('seats','Doch dann springt das rote Lämpchen vom linken Sitz auf den rechten,'),('seats','als wäre dort hinten jemand rübergerutscht.')]),
+(4,.45,[('fog','Neben diesem Sitz beschlägt die Scheibe, und zwar von innen,'),('fog','immer wieder, als würde jemand dagegen atmen.')]),
+(4,.45,[('window','Dann fährt das Fenster ganz von allein herunter.')]),
+(4,.4,[('neck','Ich gebe Gas, und plötzlich spüre ich warme Luft in meinem Nacken.')]),
+(4,.35,[('navi','In diesem Moment schaltet sich das Navi ein und sagt:')]),
+(7,.45,[('navi','Die Route wurde geändert. Wir fahren nach Hause.')]),
+(4,.45,[('route','Aber die Strecke führt nicht zu mir nach Hause, sondern mitten in den Wald.')]),
+(4,.35,[('voice','Ich drücke auf Abbrechen, aber die Stimme sagt nur:')]),
+(7,.45,[('voice','Sie werden dort schon erwartet.')]),
+(4,.45,[('stop','Ich bremse, springe aus dem Wagen und will nur noch weg,'),('door','doch hinter mir geht ganz langsam die hintere Tür auf.')]),
+(4,1.7,[('steps','Schritte platschen durch die Pfützen, direkt auf mich zu,'),('steps','und da ist niemand.')]),
+]
