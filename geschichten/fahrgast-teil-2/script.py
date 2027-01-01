@@ -1,0 +1,16 @@
+B=[
+(4,.45,[('follow','In meinem Auto sitzt jemand, den ich nicht sehen kann,'),('follow','und jetzt steigt er aus und kommt im Dunkeln auf mich zu.')]),
+(4,.45,[('sleeve','Die Schritte bleiben direkt vor mir stehen, und dann zieht etwas an meinem Ärmel,'),('sleeve','zurück zum Wagen.')]),
+(4,.45,[('back','Ich steige wieder ein, und hinten rechts leuchtet sofort das rote Lämpchen.')]),
+(4,.35,[('please','Dann sagt das Navi:')]),
+(7,.45,[('please','Bitte beeilen Sie sich.')]),
+(4,.45,[('house','Die Strecke endet vor einem einsamen Haus, in dem noch Licht brennt, und die Haustür steht offen.')]),
+(4,.45,[('prints','Im Flur erscheinen nasse Abdrücke auf dem Boden, einer nach dem anderen, bis zur Küchentür.')]),
+(4,.45,[('kitchen','Ich reiße sie auf, und da liegt ein alter Mann,'),('flash','genau der Mann, der mir am Samstag das Auto verkauft hat.')]),
+(4,.45,[('weak','Er ist gestern gestürzt und kommt seitdem nicht mehr hoch.')]),
+(4,.45,[('ambu','Der Krankenwagen kommt gerade noch rechtzeitig,'),('ask','und der alte Mann fragt mich, wie ich ihn gefunden habe.')]),
+(4,.5,[('photo','Da sehe ich das Foto an der Wand, es zeigt mein Auto,'),('photo','und hinten rechts schaut ein großer Hund aus dem Fenster.')]),
+(4,.6,[('bruno','Das ist Bruno, sagt der alte Mann leise, er ist vor drei Jahren gestorben.')]),
+(4,.5,[('empty','Auf der Heimfahrt bleibt hinten alles dunkel, und zum ersten Mal fühlt sich das Auto leer an.')]),
+(4,1.9,[('last','Doch dann piept es noch einmal,'),('last','und diesmal leuchtet der Platz direkt neben mir.')]),
+]
